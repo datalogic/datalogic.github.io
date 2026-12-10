@@ -4,10 +4,45 @@
         <title>Technical Documentation Blog</title>
         <link>https://datalogic.github.io/releases</link>
         <description>Technical Documentation Blog</description>
-        <lastBuildDate>Wed, 28 Oct 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
+        <item>
+            <title><![CDATA[Scan2Deploy Studio 2.9.0]]></title>
+            <link>https://datalogic.github.io/releases/2026/12/08/scan2deploy-studio-v.2.9.0</link>
+            <guid>https://datalogic.github.io/releases/2026/12/08/scan2deploy-studio-v.2.9.0</guid>
+            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Scan2Deploy Studio 2.9.0 is now available. This new release contains the new FOTA page, in addition to other improvements and bug fixes.]]></description>
+            <content:encoded><![CDATA[<p>Scan2Deploy Studio 2.9.0 is now available. This new release contains the new FOTA page, in addition to other improvements and bug fixes.</p>
+<p>Downloads are available in the <a href="https://github.com/datalogic/scan2deploy-studio/releases" target="_blank" rel="noopener noreferrer">Releases</a> section on the Scan2Deploy Studio Github page.</p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="enhancements">Enhancements<a href="https://datalogic.github.io/releases/2026/12/08/scan2deploy-studio-v.2.9.0#enhancements" class="hash-link" aria-label="Direct link to Enhancements" title="Direct link to Enhancements">​</a></h2>
+<ul>
+<li>Added Datalogic Arrow FOTA support ✨<!-- -->
+<ul>
+<li>Cloud-based Firmware Over-the-Air service designed for IT administrators managing fleets of Datalogic Android mobile computers and rugged scanners</li>
+</ul>
+</li>
+<li>Security improvements (<strong>NOTE: profile database will be migrated forward to newer version. After migration, it will not be compatible with older versions of Scan2Deploy Studio</strong>)<!-- -->
+<ul>
+<li>Restricted internal server endpoints to localhost access</li>
+<li>Updated Redis version</li>
+<li>Added client authentication as well as additional execution restrictions for Redis server</li>
+</ul>
+</li>
+<li>Added automatic enabling of Quickboard when profile contains configuration settings</li>
+<li>Set barcode V3 as default for new profiles</li>
+<li>Added AOSP SKU for SX40/45 and FX60/65 models</li>
+<li>Added ethernet enable setting for enterprise enrollment configuration</li>
+</ul>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="corrected-defects">Corrected Defects<a href="https://datalogic.github.io/releases/2026/12/08/scan2deploy-studio-v.2.9.0#corrected-defects" class="hash-link" aria-label="Direct link to Corrected Defects" title="Direct link to Corrected Defects">​</a></h2>
+<ul>
+<li>Fixed issue where certain multi-select settings were not loaded properly from a saved profile</li>
+<li>Fixed issue where schema migration from older profiles could cause unused actions to appear on load</li>
+<li>Fixed issue where schema deployment sections could be saved in a partial state</li>
+</ul>]]></content:encoded>
+            <category>scan2deploy-studio</category>
+        </item>
         <item>
             <title><![CDATA[Arrow FOTA 1.1.2]]></title>
             <link>https://datalogic.github.io/releases/2026/10/28/fota</link>
@@ -540,22 +575,6 @@
 <li>Updated to support Android 16</li>
 </ul>]]></content:encoded>
             <category>launcher</category>
-        </item>
-        <item>
-            <title><![CDATA[Datalogic Logger 1.6.0]]></title>
-            <link>https://datalogic.github.io/releases/2026/05/18/logger</link>
-            <guid>https://datalogic.github.io/releases/2026/05/18/logger</guid>
-            <pubDate>Mon, 18 May 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Enhancements]]></description>
-            <content:encoded><![CDATA[<h2 class="anchor anchorWithStickyNavbar_LWe7" id="enhancements">Enhancements<a href="https://datalogic.github.io/releases/2026/05/18/logger#enhancements" class="hash-link" aria-label="Direct link to Enhancements" title="Direct link to Enhancements">​</a></h2>
-<ul>
-<li>Updated to support Android 16</li>
-</ul>
-<h2 class="anchor anchorWithStickyNavbar_LWe7" id="corrected-defects">Corrected Defects<a href="https://datalogic.github.io/releases/2026/05/18/logger#corrected-defects" class="hash-link" aria-label="Direct link to Corrected Defects" title="Direct link to Corrected Defects">​</a></h2>
-<ul>
-<li>Ram Crash Dump setting is refreshed after a configuration reset.</li>
-</ul>]]></content:encoded>
-            <category>logger</category>
         </item>
     </channel>
 </rss>
